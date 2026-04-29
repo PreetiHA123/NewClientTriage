@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+
+## Azure Functions
+local.settings.json
+.python_packages/
+
+## ONNX / ML models
+*.pkl
+__pycache__/
+*.pyc
+
+## Environment
+.env
+*.env
+
+## JetBrains
+.idea/
+
+## VS Code
+.vscode/
